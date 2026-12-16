@@ -1,3 +1,5 @@
+**ml4fmri has moved to [neuroneural/ml4fmri](https://github.com/neuroneural/ml4fmri). This branch keeps version 1.x for reference; `pip install "ml4fmri<2"` installs the version described below.**
+
 ![cvbench output example](https://github.com/neuroneural/meanMLP/blob/ml4fmri/assets/cvbench_example.png?raw=true)
 # ml4fmri
 
